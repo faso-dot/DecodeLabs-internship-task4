@@ -1,0 +1,301 @@
+review_text,product,sentiment
+"I'm disappointed with this phone, the quality is subpar. Ordered in size M.",Phone,Negative
+"Bad printer, difficult to set up and unreliable. 5 stars.",Printer,Negative
+"Horrible experience with this tablet, will not buy again. Would consider other brands next time.",Tablet,Negative
+"I'm impressed with this printer, the quality is outstanding.",Printer,Positive
+"Terrible experience, the printer arrived damaged. Would consider other brands next time.",Printer,Negative
+The tablet barely works and looks cheap in person.,Tablet,Negative
+"Bad desk, customer service was unhelpful too. 1 star.",Desk,Negative
+"I am very happy with this printer, highly recommend it.",Printer,Positive
+"I am very happy with this monitor, highly recommend it. Would consider other brands next time.",Monitor,Positive
+"The chair constantly malfunctions, so frustrating.",Chair,Negative
+"Unhappy customer here, the phone is not worth it! <br> Delivered on time.",Phone,Negative
+The printer works great and looks even better in person. 5 stars.,Printer,Positive
+The chair barely works and looks cheap in person.,Chair,Negative
+"Happy customer here, the chair is well worth it! 5 stars.",Chair,Positive
+"Bad monitor, difficult to set up and unreliable. Packaging was fine.",Monitor,Negative
+"Really unhappy with the monitor, many complaints so far.",Monitor,Negative
+"This chair is not great, actually it's quite bad. 5 stars.",Chair,Negative
+"Underwhelming desk, not what I needed at all.",Desk,Negative
+"Superb desk, easy to set up and very reliable. Packaging was fine.",Desk,Positive
+Regretted the monitor from the moment I unboxed it. 1 star.,Monitor,Negative
+Fantastic printer! Fast shipping and works exactly as described. 5 stars.,Printer,Positive
+"Really pleased with the tablet, no complaints whatsoever.!!!",Tablet,Positive
+"The monitor is flimsy, badly designed, and performs poorly. Ordered in size M.",Monitor,Negative
+"Bad laptop, customer service was unhelpful too.!!!",Laptop,Negative
+Loved the monitor from the moment I unboxed it. <br> Delivered on time.,Monitor,Positive
+"The desk exceeded my expectations, excellent build quality.!!!",Desk,Positive
+"Horrible experience with this printer, will not buy again. <br> Delivered on time.",Printer,Negative
+"Bad monitor, difficult to set up and unreliable. <br> Delivered on time.",Monitor,Negative
+"The laptop constantly malfunctions, so frustrating. Ordered in size M.",Laptop,Negative
+"Worst desk I have ever purchased, waste of money. Packaging was fine.",Desk,Negative
+"The monitor works flawlessly, couldn't ask for more. Packaging was fine.",Monitor,Positive
+"Awful tablet, stopped working within a week.",Tablet,Negative
+"Impressive phone, exactly what I needed. Ordered in size M.",Phone,Positive
+"Excellent value for money, this tablet is fantastic. Would consider other brands next time.",Tablet,Positive
+"The printer constantly malfunctions, so frustrating. Would consider other brands next time.",Printer,Negative
+"I am very happy with this tablet, highly recommend it. Would consider other brands next time.",Tablet,Positive
+"The printer is not disappointing at all, really solid performance. 1 star.",Printer,Positive
+"The desk works flawlessly, couldn't ask for more. <br> Delivered on time.",Desk,Positive
+"I'm impressed with this printer, the quality is outstanding. 1 star.",Printer,Positive
+"I am very happy with this monitor, highly recommend it.",Monitor,Positive
+"This chair is not bad, actually it's genuinely great. 5 stars.",Chair,Positive
+"Superb printer, easy to set up and very reliable. Packaging was fine.",Printer,Positive
+"The monitor constantly malfunctions, so frustrating. Packaging was fine.",Monitor,Negative
+"Superb monitor, easy to set up and very reliable. <br> Delivered on time.",Monitor,Positive
+"This laptop is not bad, actually it's genuinely great. Would consider other brands next time.",Laptop,Positive
+"This phone is not bad, actually it's genuinely great. 1 star.",Phone,Positive
+"This phone is not great, actually it's quite bad. <br> Delivered on time.",Phone,Negative
+"The monitor constantly malfunctions, so frustrating.",Monitor,Negative
+"I'm impressed with this tablet, the quality is outstanding. Would consider other brands next time.",Tablet,Positive
+"Awful desk, stopped working within a week.",Desk,Negative
+"Worst chair I have ever purchased, waste of money. <br> Delivered on time.",Chair,Negative
+Fantastic printer! Fast shipping and works exactly as described. Would consider other brands next time.,Printer,Positive
+"Underwhelming monitor, not what I needed at all.",Monitor,Negative
+The desk works great and looks even better in person. <br> Delivered on time.,Desk,Positive
+Regretted the desk from the moment I unboxed it.,Desk,Negative
+"Worst desk I have ever purchased, waste of money. Would consider other brands next time.",Desk,Negative
+"The tablet is sturdy, well-designed, and performs beautifully. 1 star.",Tablet,Positive
+"Superb monitor, easy to set up and very reliable.!!!",Monitor,Positive
+"The monitor constantly malfunctions, so frustrating. Would consider other brands next time.",Monitor,Negative
+"I'm impressed with this laptop, the quality is outstanding. <br> Delivered on time.",Laptop,Positive
+"The phone is not good, very disappointing performance.",Phone,Negative
+"Wonderful experience with this desk, will buy again. Would consider other brands next time.",Desk,Positive
+Loved the phone from the moment I unboxed it.,Phone,Positive
+"Unhappy customer here, the chair is not worth it! <br> Delivered on time.",Chair,Negative
+"Really unhappy with the laptop, many complaints so far.!!!",Laptop,Negative
+The laptop works great and looks even better in person.,Laptop,Positive
+"I'm impressed with this chair, the quality is outstanding. 5 stars.",Chair,Positive
+"Bad tablet, customer service was unhelpful too. Would consider other brands next time.",Tablet,Negative
+Loved the desk from the moment I unboxed it.,Desk,Positive
+"The chair is flimsy, badly designed, and performs poorly. Would consider other brands next time.",Chair,Negative
+"Happy customer here, the printer is well worth it!",Printer,Positive
+"The laptop works flawlessly, couldn't ask for more.!!!",Laptop,Positive
+"Bad tablet, difficult to set up and unreliable. <br> Delivered on time.",Tablet,Negative
+"The desk did not meet my expectations, poor build quality. 5 stars.",Desk,Negative
+"I'm impressed with this laptop, the quality is outstanding. 1 star.",Laptop,Positive
+"The desk is not good, very disappointing performance. Packaging was fine.",Desk,Negative
+"The chair is sturdy, well-designed, and performs beautifully. 5 stars.",Chair,Positive
+"Really pleased with the monitor, no complaints whatsoever. Ordered in size M.",Monitor,Positive
+"The phone works flawlessly, couldn't ask for more. Would consider other brands next time.",Phone,Positive
+"This monitor is terrible, I regret buying it. Packaging was fine.",Monitor,Negative
+"Underwhelming chair, not what I needed at all. Would consider other brands next time.",Chair,Negative
+The chair barely works and looks cheap in person. Packaging was fine.,Chair,Negative
+"The printer is not disappointing at all, really solid performance. <br> Delivered on time.",Printer,Positive
+"The laptop exceeded my expectations, excellent build quality.!!!",Laptop,Positive
+"This phone is not bad, actually it's genuinely great.",Phone,Positive
+"Wonderful experience with this laptop, will buy again. 5 stars.",Laptop,Positive
+"I'm impressed with this printer, the quality is outstanding.!!!",Printer,Positive
+"Impressive phone, exactly what I needed. Would consider other brands next time.",Phone,Positive
+"Great desk, works perfectly and arrived early. 5 stars.",Desk,Positive
+"Best desk I have ever purchased, worth every rupee.",Desk,Positive
+"Bad phone, customer service was unhelpful too. 1 star.",Phone,Negative
+The monitor works great and looks even better in person.,Monitor,Positive
+"Excellent value for money, this laptop is fantastic. 5 stars.",Laptop,Positive
+"I'm disappointed with this monitor, the quality is subpar.",Monitor,Negative
+"The laptop works flawlessly, couldn't ask for more. 1 star.",Laptop,Positive
+"The printer exceeded my expectations, excellent build quality.",Printer,Positive
+"The laptop is not good, very disappointing performance. 1 star.",Laptop,Negative
+The laptop works great and looks even better in person.,Laptop,Positive
+"Poor value for money, this tablet is a letdown. 5 stars.",Tablet,Negative
+"Wonderful experience with this laptop, will buy again.",Laptop,Positive
+I am not happy with this desk at all. 5 stars.,Desk,Negative
+"Top-notch printer, customer service was helpful too. <br> Delivered on time.",Printer,Positive
+"Great phone, works perfectly and arrived early. Ordered in size M.",Phone,Positive
+"The phone is not good, very disappointing performance.!!!",Phone,Negative
+"The laptop is flimsy, badly designed, and performs poorly. 5 stars.",Laptop,Negative
+"The tablet is not good, very disappointing performance. 5 stars.",Tablet,Negative
+"Wonderful experience with this monitor, will buy again. Ordered in size M.",Monitor,Positive
+"Happy customer here, the desk is well worth it! Ordered in size M.",Desk,Positive
+Regretted the tablet from the moment I unboxed it. Ordered in size M.,Tablet,Negative
+"I'm impressed with this chair, the quality is outstanding. 5 stars.",Chair,Positive
+"This monitor is absolutely amazing, I love it! Ordered in size M.",Monitor,Positive
+"Unhappy customer here, the tablet is not worth it! Packaging was fine.",Tablet,Negative
+"The phone is not disappointing at all, really solid performance. 1 star.",Phone,Positive
+"The desk is flimsy, badly designed, and performs poorly. 5 stars.",Desk,Negative
+"The tablet constantly malfunctions, so frustrating.",Tablet,Negative
+"Happy customer here, the chair is well worth it! <br> Delivered on time.",Chair,Positive
+"This chair is absolutely amazing, I love it!!!!",Chair,Positive
+I am not happy with this desk at all.,Desk,Negative
+"The chair constantly malfunctions, so frustrating. 5 stars.",Chair,Negative
+"Terrible experience, the chair arrived damaged. Would consider other brands next time.",Chair,Negative
+"Best tablet I have ever purchased, worth every rupee. 1 star.",Tablet,Positive
+"The phone is not good, very disappointing performance.",Phone,Negative
+"Awful monitor, stopped working within a week. Would consider other brands next time.",Monitor,Negative
+I am not happy with this chair at all. Ordered in size M.,Chair,Negative
+"The phone is sturdy, well-designed, and performs beautifully.!!!",Phone,Positive
+"This desk is not great, actually it's quite bad. 5 stars.",Desk,Negative
+"Impressive tablet, exactly what I needed.",Tablet,Positive
+"The tablet exceeded my expectations, excellent build quality. <br> Delivered on time.",Tablet,Positive
+"Unhappy customer here, the printer is not worth it! Ordered in size M.",Printer,Negative
+"Poor value for money, this phone is a letdown.!!!",Phone,Negative
+Fantastic laptop! Fast shipping and works exactly as described. 1 star.,Laptop,Positive
+The laptop works great and looks even better in person. Would consider other brands next time.,Laptop,Positive
+The printer barely works and looks cheap in person. <br> Delivered on time.,Printer,Negative
+"The monitor works flawlessly, couldn't ask for more. Would consider other brands next time.",Monitor,Positive
+"The tablet did not meet my expectations, poor build quality. 1 star.",Tablet,Negative
+"Underwhelming laptop, not what I needed at all. Ordered in size M.",Laptop,Negative
+I am not happy with this desk at all. Packaging was fine.,Desk,Negative
+"Horrible experience with this tablet, will not buy again. Would consider other brands next time.",Tablet,Negative
+"Bad chair, customer service was unhelpful too. 5 stars.",Chair,Negative
+Fantastic phone! Fast shipping and works exactly as described. <br> Delivered on time.,Phone,Positive
+"I am very happy with this tablet, highly recommend it.",Tablet,Positive
+"The tablet works flawlessly, couldn't ask for more.",Tablet,Positive
+"Underwhelming chair, not what I needed at all. Ordered in size M.",Chair,Negative
+"Wonderful experience with this tablet, will buy again.!!!",Tablet,Positive
+"The desk is flimsy, badly designed, and performs poorly.",Desk,Negative
+"The chair is not good, very disappointing performance. Ordered in size M.",Chair,Negative
+"Wonderful experience with this tablet, will buy again. Would consider other brands next time.",Tablet,Positive
+"I am very happy with this phone, highly recommend it.",Phone,Positive
+"The laptop works flawlessly, couldn't ask for more. Would consider other brands next time.",Laptop,Positive
+"Great desk, works perfectly and arrived early. <br> Delivered on time.",Desk,Positive
+"Bad tablet, difficult to set up and unreliable.",Tablet,Negative
+"The chair exceeded my expectations, excellent build quality. Would consider other brands next time.",Chair,Positive
+"Bad desk, customer service was unhelpful too.!!!",Desk,Negative
+"The monitor did not meet my expectations, poor build quality. Packaging was fine.",Monitor,Negative
+"Underwhelming laptop, not what I needed at all. 1 star.",Laptop,Negative
+"Poor value for money, this laptop is a letdown. <br> Delivered on time.",Laptop,Negative
+"The monitor is flimsy, badly designed, and performs poorly.!!!",Monitor,Negative
+"Happy customer here, the desk is well worth it!",Desk,Positive
+"This phone is not great, actually it's quite bad. 5 stars.",Phone,Negative
+"The desk exceeded my expectations, excellent build quality. Would consider other brands next time.",Desk,Positive
+"This chair is terrible, I regret buying it. Ordered in size M.",Chair,Negative
+"Underwhelming phone, not what I needed at all. Packaging was fine.",Phone,Negative
+The phone works great and looks even better in person. <br> Delivered on time.,Phone,Positive
+"Top-notch laptop, customer service was helpful too.!!!",Laptop,Positive
+"Really pleased with the chair, no complaints whatsoever. Packaging was fine.",Chair,Positive
+"Superb phone, easy to set up and very reliable. <br> Delivered on time.",Phone,Positive
+"This tablet is terrible, I regret buying it. 1 star.",Tablet,Negative
+"Underwhelming chair, not what I needed at all. Packaging was fine.",Chair,Negative
+"The tablet is flimsy, badly designed, and performs poorly. Ordered in size M.",Tablet,Negative
+"This chair is absolutely amazing, I love it! Packaging was fine.",Chair,Positive
+"Really pleased with the phone, no complaints whatsoever.",Phone,Positive
+"The tablet constantly malfunctions, so frustrating. 5 stars.",Tablet,Negative
+The printer barely works and looks cheap in person.,Printer,Negative
+"I am very happy with this chair, highly recommend it.",Chair,Positive
+"I am very happy with this phone, highly recommend it. 5 stars.",Phone,Positive
+"Underwhelming desk, not what I needed at all.",Desk,Negative
+"The monitor exceeded my expectations, excellent build quality. <br> Delivered on time.",Monitor,Positive
+"Best printer I have ever purchased, worth every rupee. 1 star.",Printer,Positive
+I am not happy with this chair at all.,Chair,Negative
+"Great desk, works perfectly and arrived early. Ordered in size M.",Desk,Positive
+Regretted the desk from the moment I unboxed it. 5 stars.,Desk,Negative
+"The laptop exceeded my expectations, excellent build quality.",Laptop,Positive
+"This desk is terrible, I regret buying it. <br> Delivered on time.",Desk,Negative
+"The chair constantly malfunctions, so frustrating. 1 star.",Chair,Negative
+"Impressive monitor, exactly what I needed. 1 star.",Monitor,Positive
+The desk barely works and looks cheap in person.!!!,Desk,Negative
+"Bad tablet, difficult to set up and unreliable. <br> Delivered on time.",Tablet,Negative
+"Horrible experience with this chair, will not buy again. 1 star.",Chair,Negative
+"This laptop is not bad, actually it's genuinely great.!!!",Laptop,Positive
+Fantastic tablet! Fast shipping and works exactly as described. Would consider other brands next time.,Tablet,Positive
+"This monitor is not bad, actually it's genuinely great. <br> Delivered on time.",Monitor,Positive
+"Awful desk, stopped working within a week. 5 stars.",Desk,Negative
+"I'm disappointed with this laptop, the quality is subpar. Ordered in size M.",Laptop,Negative
+I am not happy with this chair at all. Packaging was fine.,Chair,Negative
+"Bad printer, difficult to set up and unreliable. <br> Delivered on time.",Printer,Negative
+"I'm impressed with this tablet, the quality is outstanding.!!!",Tablet,Positive
+"The printer is flimsy, badly designed, and performs poorly. Would consider other brands next time.",Printer,Negative
+"This laptop is not great, actually it's quite bad. 5 stars.",Laptop,Negative
+"Superb laptop, easy to set up and very reliable.!!!",Laptop,Positive
+"Worst laptop I have ever purchased, waste of money. 5 stars.",Laptop,Negative
+"The printer is sturdy, well-designed, and performs beautifully.",Printer,Positive
+Loved the printer from the moment I unboxed it.,Printer,Positive
+"I'm impressed with this chair, the quality is outstanding. <br> Delivered on time.",Chair,Positive
+"The tablet constantly malfunctions, so frustrating. <br> Delivered on time.",Tablet,Negative
+Regretted the printer from the moment I unboxed it. <br> Delivered on time.,Printer,Negative
+"Awful chair, stopped working within a week. Would consider other brands next time.",Chair,Negative
+"I'm disappointed with this phone, the quality is subpar.",Phone,Negative
+"Excellent value for money, this monitor is fantastic. 1 star.",Monitor,Positive
+"The desk works flawlessly, couldn't ask for more.!!!",Desk,Positive
+"The laptop is sturdy, well-designed, and performs beautifully. 1 star.",Laptop,Positive
+The laptop works great and looks even better in person. Would consider other brands next time.,Laptop,Positive
+"Worst tablet I have ever purchased, waste of money.",Tablet,Negative
+"Superb chair, easy to set up and very reliable. 5 stars.",Chair,Positive
+"Superb phone, easy to set up and very reliable. <br> Delivered on time.",Phone,Positive
+I am not happy with this phone at all. Would consider other brands next time.,Phone,Negative
+"I'm impressed with this phone, the quality is outstanding. 1 star.",Phone,Positive
+"I am very happy with this printer, highly recommend it.",Printer,Positive
+"This phone is not great, actually it's quite bad. Packaging was fine.",Phone,Negative
+Regretted the tablet from the moment I unboxed it.,Tablet,Negative
+Fantastic phone! Fast shipping and works exactly as described. 1 star.,Phone,Positive
+"The laptop works flawlessly, couldn't ask for more. Packaging was fine.",Laptop,Positive
+"Horrible experience with this tablet, will not buy again. Packaging was fine.",Tablet,Negative
+"Bad chair, difficult to set up and unreliable. Packaging was fine.",Chair,Negative
+"This phone is terrible, I regret buying it. Would consider other brands next time.",Phone,Negative
+"Excellent value for money, this laptop is fantastic.!!!",Laptop,Positive
+"I'm disappointed with this desk, the quality is subpar. Ordered in size M.",Desk,Negative
+"Impressive laptop, exactly what I needed. 1 star.",Laptop,Positive
+"The laptop is sturdy, well-designed, and performs beautifully. Ordered in size M.",Laptop,Positive
+"The monitor is flimsy, badly designed, and performs poorly.",Monitor,Negative
+"Underwhelming desk, not what I needed at all.",Desk,Negative
+"Really pleased with the printer, no complaints whatsoever. Ordered in size M.",Printer,Positive
+"Underwhelming tablet, not what I needed at all.",Tablet,Negative
+"This tablet is not great, actually it's quite bad. <br> Delivered on time.",Tablet,Negative
+"This tablet is terrible, I regret buying it. 5 stars.",Tablet,Negative
+"Bad tablet, difficult to set up and unreliable. Packaging was fine.",Tablet,Negative
+"Excellent value for money, this tablet is fantastic. Packaging was fine.",Tablet,Positive
+"This desk is absolutely amazing, I love it! <br> Delivered on time.",Desk,Positive
+"Really pleased with the phone, no complaints whatsoever.",Phone,Positive
+"This printer is terrible, I regret buying it. 1 star.",Printer,Negative
+"The tablet is flimsy, badly designed, and performs poorly. Packaging was fine.",Tablet,Negative
+"The tablet is flimsy, badly designed, and performs poorly. 1 star.",Tablet,Negative
+"Bad laptop, difficult to set up and unreliable. Packaging was fine.",Laptop,Negative
+The tablet barely works and looks cheap in person.,Tablet,Negative
+"Best laptop I have ever purchased, worth every rupee.",Laptop,Positive
+"This chair is not great, actually it's quite bad.",Chair,Negative
+"Best desk I have ever purchased, worth every rupee.!!!",Desk,Positive
+"The desk is flimsy, badly designed, and performs poorly. Would consider other brands next time.",Desk,Negative
+"Unhappy customer here, the phone is not worth it! 1 star.",Phone,Negative
+"Worst chair I have ever purchased, waste of money. 1 star.",Chair,Negative
+"The laptop works flawlessly, couldn't ask for more. <br> Delivered on time.",Laptop,Positive
+"Best desk I have ever purchased, worth every rupee. <br> Delivered on time.",Desk,Positive
+"Wonderful experience with this monitor, will buy again. 1 star.",Monitor,Positive
+Fantastic desk! Fast shipping and works exactly as described. Packaging was fine.,Desk,Positive
+"I'm impressed with this laptop, the quality is outstanding. Would consider other brands next time.",Laptop,Positive
+"The monitor is sturdy, well-designed, and performs beautifully. Packaging was fine.",Monitor,Positive
+Loved the printer from the moment I unboxed it.!!!,Printer,Positive
+The desk works great and looks even better in person. <br> Delivered on time.,Desk,Positive
+"The phone exceeded my expectations, excellent build quality. <br> Delivered on time.",Phone,Positive
+"Terrible experience, the phone arrived damaged. Would consider other brands next time.",Phone,Negative
+"This phone is not bad, actually it's genuinely great.",Phone,Positive
+"The monitor works flawlessly, couldn't ask for more.",Monitor,Positive
+"Best printer I have ever purchased, worth every rupee. 1 star.",Printer,Positive
+"The chair is not good, very disappointing performance. <br> Delivered on time.",Chair,Negative
+"Really pleased with the monitor, no complaints whatsoever. <br> Delivered on time.",Monitor,Positive
+"I'm impressed with this phone, the quality is outstanding. 5 stars.",Phone,Positive
+"The laptop is not good, very disappointing performance. Ordered in size M.",Laptop,Negative
+"Terrible experience, the phone arrived damaged. Packaging was fine.",Phone,Negative
+"Top-notch phone, customer service was helpful too. 1 star.",Phone,Positive
+"Terrible experience, the laptop arrived damaged. 5 stars.",Laptop,Negative
+"Horrible experience with this laptop, will not buy again. <br> Delivered on time.",Laptop,Negative
+"The printer is not disappointing at all, really solid performance.!!!",Printer,Positive
+"The tablet is sturdy, well-designed, and performs beautifully.!!!",Tablet,Positive
+"Underwhelming printer, not what I needed at all. Packaging was fine.",Printer,Negative
+"This laptop is terrible, I regret buying it. <br> Delivered on time.",Laptop,Negative
+"Bad chair, customer service was unhelpful too. Packaging was fine.",Chair,Negative
+"Really unhappy with the laptop, many complaints so far. 5 stars.",Laptop,Negative
+"Horrible experience with this laptop, will not buy again. 1 star.",Laptop,Negative
+"The monitor exceeded my expectations, excellent build quality. Ordered in size M.",Monitor,Positive
+"The laptop works flawlessly, couldn't ask for more. Packaging was fine.",Laptop,Positive
+"The printer is not good, very disappointing performance. 5 stars.",Printer,Negative
+"I'm disappointed with this laptop, the quality is subpar. 1 star.",Laptop,Negative
+"Superb monitor, easy to set up and very reliable. <br> Delivered on time.",Monitor,Positive
+"The monitor did not meet my expectations, poor build quality.",Monitor,Negative
+"The phone did not meet my expectations, poor build quality. Would consider other brands next time.",Phone,Negative
+Regretted the phone from the moment I unboxed it. 5 stars.,Phone,Negative
+"Bad desk, customer service was unhelpful too.",Desk,Negative
+"The phone exceeded my expectations, excellent build quality.",Phone,Positive
+"I'm impressed with this chair, the quality is outstanding.",Chair,Positive
+"The phone is not good, very disappointing performance. 5 stars.",Phone,Negative
+"Wonderful experience with this phone, will buy again. Would consider other brands next time.",Phone,Positive
+Fantastic chair! Fast shipping and works exactly as described.,Chair,Positive
+"Really unhappy with the tablet, many complaints so far.",Tablet,Negative
+"The chair works flawlessly, couldn't ask for more. Packaging was fine.",Chair,Positive
+"Underwhelming desk, not what I needed at all.",Desk,Negative
+"Superb monitor, easy to set up and very reliable. Packaging was fine.",Monitor,Positive
+"Bad chair, difficult to set up and unreliable.!!!",Chair,Negative
+"This tablet is absolutely amazing, I love it! 1 star.",Tablet,Positive
+"I am very happy with this printer, highly recommend it. Would consider other brands next time.",Printer,Positive
+"Bad laptop, difficult to set up and unreliable. Packaging was fine.",Laptop,Negative
+"Impressive monitor, exactly what I needed. 5 stars.",Monitor,Positive
